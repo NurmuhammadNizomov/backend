@@ -20,6 +20,7 @@ Har bir bo'limda uchta qism bor: nazariy kurs (`00-index.md`), mustaqil o'rganis
 | Mavzu | Qamrov | Bo'limlar |
 |---|---|---|
 | **PostgreSQL** | MVCC, WAL, B-Tree/GIN/GiST indekslar, Query Planner, Locking, Partitioning | [Kurs](postgresql/00-index.md) · [Reja](postgresql/plan.md) · [Interview](postgresql/interview/00-index.md) |
+| **NoSQL** | MongoDB, DynamoDB, Cassandra, data modeling, sharding va CAP tanlovlari | [Kurs](nosql/00-index.md) · [Reja](nosql/plan.md) · [Interview](nosql/interview/00-index.md) |
 | **Redis** | Data structures, RDB/AOF, caching patternlar, distributed lock, Cluster | [Kurs](redis/00-index.md) · [Reja](redis/plan.md) · [Interview](redis/interview/00-index.md) |
 | **ClickHouse** | MergeTree oilasi, ORDER BY/PARTITION BY, Materialized Views, Kafka ingest | [Kurs](clickhouse/00-index.md) · [Reja](clickhouse/plan.md) · [Interview](clickhouse/interview/00-index.md) |
 | **OpenSearch** | Index mappings, analyzer/tokenizer, Query DSL, PostgreSQL sinxronizatsiyasi | [Kurs](opensearch/00-index.md) · [Reja](opensearch/plan.md) · [Interview](opensearch/interview/00-index.md) |
@@ -30,6 +31,7 @@ Har bir bo'limda uchta qism bor: nazariy kurs (`00-index.md`), mustaqil o'rganis
 | Mavzu | Qamrov | Bo'limlar |
 |---|---|---|
 | **System Design** | CAP/PACELC, Clean Architecture/DDD, Saga, Outbox, Circuit Breaker | [Kurs](system-design/00-index.md) · [Reja](system-design/plan.md) · [Interview](system-design/interview/00-index.md) |
+| **API Protokollari** | OpenAPI/Swagger, WebSockets, SSE, gRPC, GraphQL | [Kurs](api-protocols/00-index.md) · [Reja](api-protocols/plan.md) · [Interview](api-protocols/interview/00-index.md) |
 | **RabbitMQ** | AMQP 0-9-1, Exchange turlari, Prefetch/QoS, DLX, Quorum Queues | [Kurs](rabbitmq/00-index.md) · [Reja](rabbitmq/plan.md) · [Interview](rabbitmq/interview/00-index.md) |
 | **Apache Kafka** | Commit log, Partitions, Consumer Groups, Rebalancing, ISR, Exactly-Once | [Kurs](kafka/00-index.md) · [Reja](kafka/plan.md) · [Interview](kafka/interview/00-index.md) |
 | **Temporal** | Durable execution, Workflows, Activities, Signals, Saga pattern | [Kurs](temporal/00-index.md) · [Reja](temporal/plan.md) · [Interview](temporal/interview/00-index.md) |
