@@ -2,9 +2,16 @@
 
 Junior+ dan Senior darajagacha backend tizimlarining ishlash prinsiplari, arxitektura qarorlari va production muammolarini tahlil qiluvchi qo'llanma.
 
-Mavzular o'rganish ketma-ketligi bo'yicha 6 bosqichga ajratilgan. Har bir bo'limda nazariy kurs (`00-index.md`), o'rganish rejasi (`plan.md`) va suhbat savollari (`interview/00-index.md`) bor.
+Mavzular o'rganish ketma-ketligi bo'yicha 7 bosqichga ajratilgan. Har bir bo'limda nazariy kurs (`00-index.md`), o'rganish rejasi (`plan.md`) va suhbat savollari (`interview/00-index.md`) bor.
 
 ---
+
+## 0. Til Asoslari (JavaScript va TypeScript)
+
+| # | Mavzu | Qamrov | Bo'limlar |
+|---|---|---|---|
+| 0.1 | **JavaScript** | Execution Context, Closures, Prototypes, Event Loop, Async/Await, Memory | [Kurs](js/00-index.md) · [Reja](js/plan.md) · [Interview](js/interview/00-index.md) |
+| 0.2 | **TypeScript** | Type System, Generics, Utility Types, Conditional Types, Narrowing | [Kurs](ts/00-index.md) · [Reja](ts/plan.md) · [Interview](ts/interview/00-index.md) |
 
 ## 1. Runtime va Backend Frameworklar
 
