@@ -1,6 +1,6 @@
 # System Design Interview Savollari
 
-> Senior-level javoblar bilan — nafaqat "nima" balki "nima uchun" va "qanday"
+> Savol va javoblar sabab-oqibat hamda real misollar asosida tuzilgan.
 >
 > Har bir savol `[Middle]`, `[Middle+]`, `[Senior]` daraja belgisi bilan
 
