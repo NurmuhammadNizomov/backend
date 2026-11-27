@@ -57,6 +57,7 @@ Mavzular o'rganish ketma-ketligi bo'yicha 7 bosqichga ajratilgan. Har bir bo'lim
 
 | # | Mavzu | Qamrov | Bo'limlar |
 |---|---|---|---|
-| 6.1 | **Docker** | Namespaces, cgroups, OverlayFS, multi-stage build, networking, security | [Kurs](docker/00-index.md) · [Reja](docker/plan.md) · [Interview](docker/interview/00-index.md) |
-| 6.2 | **Kubernetes** | Pod, Deployment, Service, Ingress, ConfigMap/Secret, Probes, HPA | [Kurs](kubernetes/00-index.md) · [Reja](kubernetes/plan.md) · [Interview](kubernetes/interview/00-index.md) |
-| 6.3 | **CI/CD** | GitHub Actions, GitLab CI, caching, secrets, Blue-Green/Canary, Prometheus/Loki | [Kurs](cicd/00-index.md) · [Reja](cicd/plan.md) · [Interview](cicd/interview/00-index.md) |
+| 6.1 | **Git** | Blob/Tree/Commit, Merge vs Rebase, Reflog, Bisect, Worktree, Hooks | [Kurs](git/00-index.md) · [Reja](git/plan.md) · [Interview](git/interview/00-index.md) |
+| 6.2 | **Docker** | Namespaces, cgroups, OverlayFS, multi-stage build, networking, security | [Kurs](docker/00-index.md) · [Reja](docker/plan.md) · [Interview](docker/interview/00-index.md) |
+| 6.3 | **Kubernetes** | Pod, Deployment, Service, Ingress, ConfigMap/Secret, Probes, HPA | [Kurs](kubernetes/00-index.md) · [Reja](kubernetes/plan.md) · [Interview](kubernetes/interview/00-index.md) |
+| 6.4 | **CI/CD** | GitHub Actions, GitLab CI, caching, secrets, Blue-Green/Canary, Prometheus/Loki | [Kurs](cicd/00-index.md) · [Reja](cicd/plan.md) · [Interview](cicd/interview/00-index.md) |
