@@ -84,4 +84,14 @@ Shu sababli Node.js da I/O kutishlar asosiy threadni band qilmaydi, lekin og'ir 
 
 ---
 
+## 6. Reactor Pattern, REPL va WASI
+
+- **Reactor Pattern**: Node.js ning bloklamaydigan I/O arxitektura modeli ikki qismdan iborat:
+  1. **Reactor (Event Demultiplexer / Event Loop)**: OS kernelidan (`epoll`/`kqueue`) I/O hodisalari tayyor bo'lganini qabul qilib, mos navbatga uzatadi.
+  2. **Handler**: Hodisa tayyor bo'lganda chaqiriladigan callback funksiyasi.
+- **REPL (Read, Eval, Print, Loop)**: Terminalda `node` buyrug'i orqali ochiladigan interaktiv muhit bo'lib, JS kodni darhol o'qib, bajarib, natijasini chop etadi va keyingi kiritishni kutadi.
+- **WASI (WebAssembly System Interface)**: Node.js ichidagi `node:wasi` moduli WebAssembly dasturlariga brauzerdan tashqarida ham POSIX ga o'xshash tizim interfeyslari (fayl tizimi, env, standart oqimlar) bilan xavfsiz (sandboxed) ishlash imkonini beradi.
+
+---
+
 **Keyingi bo'lim:** [02-modules.md](02-modules.md) — CommonJS va ESM qanday yuklanadi, keshlanadi va farqlanadi.

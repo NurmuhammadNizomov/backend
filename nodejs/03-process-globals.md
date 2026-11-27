@@ -91,4 +91,22 @@ http.createServer((req, res) => {
 
 ---
 
+## 5. Node.js Exit Codes (Chiqish Kodlari)
+
+Jarayon to'xtaganda operatsion tizim va Kubernetes/Docker sababni `exit code` orqali aniqlaydi:
+
+| Kod | Ma'nosi | Izoh |
+|---|---|---|
+| `0` | Muvaffaqiyatli tugash | Xatosiz chiqish |
+| `1` | Uncaught Fatal Exception | Ushlanmagan istisno (`uncaughtException`) |
+| `2` | Unused | Bash tomonidan shell buyruq xatosi uchun band |
+| `3` | Internal JS Parse Error | Node.js ichki skriptini o'qishda sintaktik xato |
+| `4` | Internal JS Evaluation Failure | Bootstrap bosqichida ichki funksiya qiymat qaytarmagan |
+| `5` | Fatal Error | V8 dvigatelida tiklanmas xato (masalan, Heap OOM) |
+| `7` | Internal Exception Handler Failure | `uncaughtException` handlerining o'zida xato chiqqan |
+| `9` | Invalid Argument | Noto'g'ri CLI flag (`node --invalid-flag`) |
+| `128 + N` | Signal Exits | `SIGTERM` (`128 + 15 = 143`), `SIGKILL` (`128 + 9 = 137`, OOMKilled) |
+
+---
+
 **Keyingi bo'lim:** [04-event-loop.md](04-event-loop.md) — Event Loop fazalari, `nextTick` vs `Promise` va starvation muammosi.

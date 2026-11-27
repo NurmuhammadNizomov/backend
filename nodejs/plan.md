@@ -11,6 +11,7 @@
 - libuv — Cross-platform async I/O (epoll, kqueue, IOCP)
 - Node.js C++ Bindings va N-API (node-addon-api)
 - Single-threaded JS vs Multi-threaded C++ runtime
+- Reactor Pattern, REPL va WASI (`node:wasi`)
 
 **Keyingi bo'limga ilova:** → `02-modules.md` — CommonJS va ESM qanday yuklanadi va keshlanadi.
 

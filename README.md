@@ -61,3 +61,4 @@ Mavzular o'rganish ketma-ketligi bo'yicha 7 bosqichga ajratilgan. Har bir bo'lim
 | 6.2 | **Docker** | Namespaces, cgroups, OverlayFS, multi-stage build, networking, security | [Kurs](docker/00-index.md) · [Reja](docker/plan.md) · [Interview](docker/interview/00-index.md) |
 | 6.3 | **Kubernetes** | Pod, Deployment, Service, Ingress, ConfigMap/Secret, Probes, HPA | [Kurs](kubernetes/00-index.md) · [Reja](kubernetes/plan.md) · [Interview](kubernetes/interview/00-index.md) |
 | 6.4 | **CI/CD** | GitHub Actions, GitLab CI, caching, secrets, Blue-Green/Canary, Prometheus/Loki | [Kurs](cicd/00-index.md) · [Reja](cicd/plan.md) · [Interview](cicd/interview/00-index.md) |
+| 6.5 | **AWS** | EC2, S3, EBS vs Instance Store, VPC, Route 53, CloudFront, IAM, CloudWatch | [Kurs](aws/00-index.md) · [Reja](aws/plan.md) · [Interview](aws/interview/00-index.md) |

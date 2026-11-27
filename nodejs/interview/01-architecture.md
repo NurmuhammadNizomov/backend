@@ -27,3 +27,17 @@ Faqat JavaScript kodini bajaradigan asosiy thread (Event Loop) bitta. Aslida Nod
 
 **Javob:**
 Oddiy V8 C++ addonlar bevosita V8 ichki API lariga bog'lanadi. Node.js ning har bir major versiyasida V8 API o'zgargani uchun bunday addonlarni qayta kompilyatsiya qilishga to'g'ri keladi. **N-API** ABI (Application Binary Interface) barqarorligini ta'minlaydi: bir marta kompilyatsiya qilingan C/C++/Rust moduli Node.js ning keyingi versiyalarida ham qayta build qilmasdan ishlaydi.
+
+---
+
+### 4. Reactor Pattern Node.js da qanday ishlaydi? `[Middle]`
+
+**Javob:**
+Node.js asinxron I/O ni Reactor Pattern orqali boshqaradi: dastur I/O so'rovini **Event Demultiplexer** (libuv / OS `epoll`/`kqueue`) ga topshiradi va unga **Handler** (callback) bog'laydi. OS amalni tugatgach hodisa Event Queue ga tushadi va **Event Loop** mos handlerlarni bitta asosiy threadda ketma-ket bajaradi.
+
+---
+
+### 5. WASI nima va Node.js da nima uchun qo'shilgan? `[Middle+]`
+
+**Javob:**
+**WASI (WebAssembly System Interface)** — WebAssembly (`.wasm`) modullariga brauzer sandboxidan tashqarida, server tomonda ham fayl tizimi, vaqt va muhit o'zgaruvchilari kabi POSIX-like OS resurslaridan ruxsatlangan chegarada xavfsiz foydalanish imkonini beruvchi standart interfeys (`node:wasi`).
