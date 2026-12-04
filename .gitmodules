@@ -1,0 +1,3 @@
+[submodule "02-frontend/upstream-course"]
+	path = 02-frontend/upstream-course
+	url = https://github.com/islom929/frontend.git
